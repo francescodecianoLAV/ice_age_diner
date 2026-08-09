@@ -6,7 +6,7 @@
 
 ## Play the Game
 The game is deployed and fully playable directly from your browser via GitHub Pages:  
-**[Play Ice Age Diner Here!](https://sapienzainteractivegraphicscourse.github.io/final-project-ice_age_diner/)**
+**[Play Ice Age Diner Here!](https://francescodecianolav.github.io/ice_age_diner/)**
 
 ---
 
