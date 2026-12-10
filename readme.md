@@ -45,7 +45,7 @@ Below is the organizational tree of the application codebase and asset repositor
 ├── audio/
 │   └── *.mp3
 ├── css/
-│   └── styles.css
+│   └── styles.css 
 ├── fonts/
 │   └── IceAgeMovie.otf
 ├── js/
